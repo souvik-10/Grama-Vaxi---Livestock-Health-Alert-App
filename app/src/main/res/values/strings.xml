@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Grama-Vaxi</string>
+    <string name="welcome_message">Welcome to Grama-Vaxi\nYour Livestock Health Alert</string>
+    <string name="register_animal">Register Animal (ಪ್ರಾಣಿ ನೋಂದಣಿ)</string>
+    <string name="animal_records">Animal Records (ಪ್ರಾಣಿಗಳ ದಾಖಲೆಗಳು)</string>
+    <string name="vaccine_calendar">Vaccine Calendar (ಲಸಿಕೆ ಕ್ಯಾಲೆಂಡರ್)</string>
+    <string name="camp_alerts">Camp Alerts (ಕ್ಯಾಂಪ್ ಅಲರ್ಟ್)</string>
+    <string name="disease_report">Disease Report (ರೋಗ ವರದಿ)</string>
+    
+    <!-- Register Screen -->
+    <string name="animal_name">Animal Name / ಪ್ರಾಣಿಯ ಹೆಸರು</string>
+    <string name="breed">Breed / ತಳಿ</string>
+    <string name="age">Age (Months) / ವಯಸ್ಸು (ತಿಂಗಳು)</string>
+    <string name="gender">Gender / ಲಿಂಗ</string>
+    <string name="owner_name">Owner Name / ಮಾಲೀಕರ ಹೆಸರು</string>
+    <string name="village_name">Village Name / ಗ್ರಾಮದ ಹೆಸರು</string>
+    <string name="last_vaccine_date">Last Vaccination Date / ಕೊನೆಯ ಲಸಿಕೆ ದಿನಾಂಕ</string>
+    <string name="save">Save Record (ಉಳಿಸಿ)</string>
+    
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="select_animal_type">Select Animal Type</string>
+    <string name="sheep">Sheep / ಕುರಿ</string>
+    <string name="goat">Goat / ಮೇಕೆ</string>
+    <string name="cattle">Cattle / ಹಸು</string>
+
+    <string name="report_disease">Submit Disease Report</string>
+    <string name="symptoms">Symptoms / ರೋಗಲಕ್ಷಣಗಳು</string>
+</resources>

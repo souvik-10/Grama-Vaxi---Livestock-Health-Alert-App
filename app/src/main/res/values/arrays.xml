@@ -1,0 +1,7 @@
+<resources>
+    <string-array name="animal_types">
+        <item>@string/sheep</item>
+        <item>@string/goat</item>
+        <item>@string/cattle</item>
+    </string-array>
+</resources>
